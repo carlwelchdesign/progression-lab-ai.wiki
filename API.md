@@ -1,5 +1,3 @@
-# API
-
 ## Overview
 
 The API layer is implemented with Next.js route handlers under `app/api/` and split by domain.
